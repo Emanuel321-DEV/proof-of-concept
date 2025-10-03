@@ -10,9 +10,9 @@
               <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
             </linearGradient>
           </defs>
-          <polygon points="12 2 2 7 12 12 22 7 12 2" fill="url(#logoGradient)" stroke="none"></polygon>
-          <polyline points="2 17 12 22 22 17" fill="url(#logoGradient)" stroke="none"></polyline>
-          <polyline points="2 12 12 17 22 12" fill="url(#logoGradient)" stroke="none"></polyline>
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="url(#logoGradient)" opacity="0.3"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" fill="none" stroke="url(#logoGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </div>
       <div class="loading-dots">
@@ -28,9 +28,8 @@
       <!-- Logo -->
       <div class="logo">
         <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#5b5fc7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-          <polyline points="2 17 12 22 22 17"></polyline>
-          <polyline points="2 12 12 17 22 12"></polyline>
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
         </svg>
       </div>
 
@@ -73,7 +72,7 @@
         </div>
 
         <!-- Submit Button -->
-        <button type="submit" class="sign-in-button" [disabled]="!loginForm.valid">
+        <button type="submit" class="sign-in-button">
           Entrar
         </button>
       </form>
